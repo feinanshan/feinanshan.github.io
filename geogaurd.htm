@@ -1,1 +1,146 @@
 
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>GeoGuard 山川智护宣传页</title>
+    <style>
+        body {
+            font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f7fa;
+            color: #333;
+        }
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 36px;
+        }
+        header p {
+            margin-top: 10px;
+            font-size: 18px;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        h2 {
+            color: #2c3e50;
+            border-left: 5px solid #3498db;
+            padding-left: 10px;
+        }
+        .features, .data-stats {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .feature, .stat {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            flex: 1 1 calc(50% - 20px);
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .feature h3, .stat h3 {
+            margin-top: 0;
+            color: #3498db;
+        }
+        footer {
+            background-color: #ecf0f1;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+            color: #7f8c8d;
+        }
+        @media (max-width: 600px) {
+            .feature, .stat {
+                flex: 1 1 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>GeoGuard 山川智护</h1>
+        <p>地质灾害全周期智能应急解决方案</p>
+    </header>
+
+    <section>
+        <h2>项目简介</h2>
+        <p>GeoGuard 是由电子科技大学未来媒体中心研发的地质灾害应急大模型智能体，融合地质专业知识库与多智能体协同技术，构建灾前预警、灾时研判、灾后评估的全周期应急响应体系。</p>
+    </section>
+
+    <section>
+        <h2>核心功能</h2>
+        <div class="features">
+            <div class="feature">
+                <h3>灾害知识问答</h3>
+                <p>提供地质灾害类型、机制、应急避险等专业知识的问答服务，提升公众防灾减灾意识。</p>
+            </div>
+            <div class="feature">
+                <h3>历史灾害查询</h3>
+                <p>查询典型灾害案例和区域风险信息，辅助识别高风险区域，支持风险评估。</p>
+            </div>
+            <div class="feature">
+                <h3>灾情识别与研判</h3>
+                <p>基于多模态数据，快速识别灾情并进行风险研判，生成应急处置建议。</p>
+            </div>
+            <div class="feature">
+                <h3>灾后科学评估</h3>
+                <p>对灾害影响进行科学评估，支持灾后恢复与重建决策。</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>技术架构</h2>
+        <p>GeoGuard 基于 Qwen-7B 模型进行 LoRA 微调，采用多智能体协作架构，融合“双模增强检索”技术，构建“检索–验证–修正”的信息处理链条，提升应急响应的智能化水平。</p>
+    </section>
+
+    <section>
+        <h2>数据支持</h2>
+        <div class="data-stats">
+            <div class="stat">
+                <h3>具体地点报道</h3>
+                <p>79,776 条</p>
+            </div>
+            <div class="stat">
+                <h3>历史灾害数据</h3>
+                <p>200,000 条</p>
+            </div>
+            <div class="stat">
+                <h3>应急灾害知识</h3>
+                <p>58,414 条</p>
+            </div>
+            <div class="stat">
+                <h3>政策法规标准</h3>
+                <p>19,047 条</p>
+            </div>
+            <div class="stat">
+                <h3>专业学术知识</h3>
+                <p>369,844 条</p>
+            </div>
+            <div class="stat">
+                <h3>通用公众数据集</h3>
+                <p>917,424 条</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>使用条款</h2>
+        <p>GeoGuard 模型与数据开放给科研机构和公益组织申请使用，禁止商业用途。</p>
+    </section>
+
+    <footer>
+        <p>© 2025 电子科技大学未来媒体中心. 保留所有权利。</p>
+    </footer>
+</body>
+</html>
